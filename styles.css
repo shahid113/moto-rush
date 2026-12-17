@@ -1,0 +1,113 @@
+@font-face{font-family:Rush;src:url(media/roboto-black.ttf);font-weight:900;font-display:swap}
+:root{--orange:#ff591f;--line:#ffffff21;--dark:#0a0b0d;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--dark);color:#fff;font:16px/1.6 Arial,sans-serif}
+.wrap{width:min(86%,1400px);margin:auto}
+a{color:inherit;text-decoration:none}
+a:hover,button:hover,h1 span,h2 span,.brand span,.policy a,.email a{color:var(--orange)}
+header,footer{background:#090a0ceF}
+header{border-bottom:1px solid var(--line)}
+.bar,nav,.platform,.brand,.actions,.more,.button,.tag,.stats li,.galleryTop,.controls{display:flex;align-items:center}
+.bar,.galleryTop{justify-content:space-between}
+.bar{min-height:82px;gap:20px}
+.brand,h1,h2,h3,.stats strong{font:900 26px/1 Rush,Arial,sans-serif;text-transform:uppercase;letter-spacing:-.045em;transform:skew(-11deg)}
+.brand img{width:43px;margin-right:8px;transform:skew(11deg)}
+.brand:hover{color:white}
+nav{gap:clamp(22px,3vw,56px);font-size:15px;font-weight:bold;color:#c7c7ca}
+nav a{position:relative}
+nav [aria-current]{color:white}
+header [aria-current]:after{content:"";position:absolute;bottom:-9px;left:0;width:100%;height:3px;background:var(--orange);transform:skew(-24deg)}
+.platform{gap:8px;font-size:14px;font-weight:bold}
+.platform b{margin-left:10px;padding:1px 6px;border:1px solid #737477;border-radius:5px;font-size:12px}
+.hero{background:linear-gradient(90deg,#060708bd,transparent 58%),url(media/hero.png) center/cover no-repeat}
+.hero .wrap{padding-block:clamp(50px,5.4vw,100px)}
+.tag,.stats li,figcaption b{font:900 13px Rush,sans-serif;text-transform:uppercase;letter-spacing:.14em}
+.tag{gap:14px}
+.tag:before{content:"";width:26px;height:15px;background:repeating-linear-gradient(90deg,var(--orange) 0 6px,transparent 6px 10px);transform:skew(-25deg);margin-left:3px}
+h1{font-size:clamp(92px,9.9vw,176px);line-height:.82;letter-spacing:-.055em;margin:.18em 0 .2em -.015em;width:fit-content}
+.hero h1 span{display:block}
+p{color:#c9c9cd;margin:0}
+.hero p{max-width:min(39vw,430px);font-size:clamp(17px,1.32vw,21px)}
+.actions{gap:28px;margin-top:32px;flex-wrap:wrap}
+.button,button{background:var(--orange);border-radius:8px;color:#090909;font:bold 16px Arial,sans-serif;padding:0 24px;height:58px;justify-content:center;gap:12px;transition:.2s}
+.button div{font-size:21px;letter-spacing:-.04em}
+.button small{display:block;text-transform:uppercase;font-size:10px;letter-spacing:.08em}
+.button:hover{background:#ff7842;color:black;transform:translateY(-2px)}
+.more{gap:11px;font-size:15px;font-weight:bold}
+.more span,button{border:1px solid #ffffff68;background:#10111488;color:white;text-align:center}
+.more span{width:33px;border-radius:50%;font:21px/31px Arial}
+.more:hover span,button:hover{border-color:var(--orange)}
+.band{background:#131416;border-block:1px solid var(--line)}
+.stats{list-style:none;padding:36px 0;display:grid;grid-template-columns:repeat(4,1fr)}
+.stats li{justify-content:center;gap:20px;color:#bbbcc1;font-size:12px;letter-spacing:.11em}
+.stats li+li{border-left:1px solid #ffffff26}
+.stats svg{width:40px;fill:none;stroke:var(--orange);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.stats strong{display:block;font-size:34px;color:white;margin-bottom:5px}
+.gallery,.tips,.policy{padding-block:clamp(55px,6vw,110px)}
+h2{font-size:clamp(34px,4vw,72px);margin:20px 0 30px}
+.controls{gap:10px}
+button{cursor:pointer}
+.controls button{height:44px;width:44px;padding:0;font-size:23px}
+figure{margin:0;position:relative}
+figure img{width:100%;display:block;border-radius:14px;aspect-ratio:2;object-fit:contain;background:#111}
+figcaption{margin-top:24px}
+figcaption b{color:var(--orange)}
+h3{margin:10px 0;font-size:28px}
+footer{border-top:1px solid var(--line);color:#aaa}
+footer .bar{min-height:120px}
+footer .brand{color:white}
+.policy,.tips{max-width:820px;overflow-wrap:anywhere}
+.policy h1{font-size:clamp(40px,7vw,90px);line-height:1}
+.policy h2,.tips h2{font-size:clamp(23px,3vw,32px);margin:44px 0 16px}
+.policy p,.policy ul,.tips p{font-size:17px;line-height:1.75;color:#d3d4d7;margin-top:18px}
+.policy a,.email a{text-decoration:underline;text-underline-offset:4px}
+time{color:#aaa}
+.contact h1{font-size:clamp(68px,7vw,110px)}
+.email{margin-top:18px;font-size:clamp(17px,1.55vw,26px);font-weight:bold;overflow-wrap:anywhere}
+[role=status]{margin-top:14px}
+.tips h2{margin-top:0}
+@media(max-width:1100px){
+.wrap{width:90%}
+.hero{background-position:42% center}
+.stats li{gap:12px;font-size:10px}
+.actions{gap:16px}
+.hero p{max-width:41vw}
+}
+@media(max-width:850px){
+.bar{flex-wrap:wrap;padding-block:20px}
+nav{order:3;width:100%;justify-content:center;font-size:14px;padding-bottom:6px}
+.hero{background-position:50% center;background-image:linear-gradient(90deg,#07080afc,#07080a99 40%,transparent 70%),url(media/hero.png)}
+.stats{grid-template-columns:1fr 1fr;row-gap:32px}
+.stats li:nth-child(3){border:0}
+.stats li{justify-content:start;padding-left:6vw}
+}
+@media(max-width:680px){
+.brand{font-size:21px}
+.brand img{width:34px}
+.platform{font-size:12px;gap:5px}
+.platform b{margin-left:3px}
+.hero{background:linear-gradient(transparent 40vw,var(--dark) 59vw),url(media/hero.png) 89% top/auto 60vw no-repeat}
+.hero .wrap{padding:51vw 0 38px}
+.tag{font-size:11px}
+h1,.contact h1{font-size:15vw;line-height:1;margin:.25em 0}
+.hero h1 span{display:inline}
+.hero p{max-width:none;font-size:16px}
+.actions{margin-top:24px;gap:14px}
+.button,button{padding:0 14px;height:52px;font-size:14px;gap:7px}
+.button div{font-size:17px}
+.button svg{width:20px}
+.more{font-size:13px;gap:6px}
+.more span{width:25px;line-height:23px;font-size:17px}
+.stats{padding:26px 0;row-gap:26px}
+.stats li{font-size:9px;letter-spacing:.07em;padding-left:4vw}
+.stats li:nth-child(odd){padding:0}
+.stats svg{width:29px}
+.stats strong{font-size:25px}
+.galleryTop{align-items:end;margin:18px 0}
+.gallery h2{font-size:7vw;margin:0}
+.controls{gap:5px}
+.controls button{width:32px;height:32px;font-size:17px}
+.policy h1{font-size:10vw}
+footer small{font-size:11px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
